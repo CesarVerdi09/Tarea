@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Responsivo Moderno</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+            flex-wrap: wrap;
+        }
+
+        .barramenu {
+            background-color: #ffffff;
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+        }
+
+        .principal {
+            background-color: #ffffff;
+            flex: 3;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        .principal img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .infoextra {
+            background-color: #e9ecf3;
+            flex: 1;
+            min-width: 200px;
+            padding: 20px;
+            border-left: 1px solid #ddd;
+        }
+
+        footer {
+            background-color: #1e1e2f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Sitio Web Responsivo</h1>
+        <p>Diseño moderno y adaptable</p>
+    </header>
+
+    <div class="container">
+        <div class="barramenu">
+            <h3>Menú</h3>
+            <ul>
+                <li>Inicio</li>
+                <li>Servicios</li>
+                <li>Contacto</li>
+            </ul>
+        </div>
+        
+        <div class="principal">
+            <h2>Contenido Principal</h2>
+            <p>Este es el contenido principal con un diseño más limpio y profesional.</p>
+
+            <!-- Imagen integrada -->
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Imagen de ejemplo">
+        </div>
+
+        <div class="infoextra">
+            <h3>Info Extra</h3>
+            <p>Sección adicional para noticias, tips o información relevante.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>Nombre:</strong> César Verdi</p>
+        <p><strong>Carrera:</strong> Diseño Gráfico</p>
+        <p><strong>Ubicación:</strong> Mérida, Yucatán</p>
+        <p>&copy; 2026 - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
